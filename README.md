@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Syahril Ramadhani Ardiansyah</h1>
-<h3 align="center">Backend and spreadsheet automation</h3>
+<h3 align="center">Internal tools, mostly for warehouse ops</h3>
 
 <p align="center">
   I build internal tools for warehouse operations: SKU PDFs to Excel, return matching in Google Sheets, and stock dashboards per brand.
